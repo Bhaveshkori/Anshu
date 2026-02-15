@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Anshu Store | E-commerce</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <h1>Anshu Store</h1>
+        <p class="tagline">Simple, fast, and reliable shopping</p>
+      </div>
+      <button id="cart-button" class="cart-button" aria-label="Open shopping cart">
+        🛒 Cart <span id="cart-count">0</span>
+      </button>
+    </header>
+
+    <main>
+      <section class="hero">
+        <h2>Find what you need</h2>
+        <p>Search products, filter by category, and add items to cart quickly.</p>
+      </section>
+
+      <section class="controls" aria-label="Product controls">
+        <input id="search" type="search" placeholder="Search by product name" />
+        <select id="category-filter">
+          <option value="all">All Categories</option>
+          <option value="electronics">Electronics</option>
+          <option value="fashion">Fashion</option>
+          <option value="home">Home</option>
+          <option value="grocery">Grocery</option>
+        </select>
+        <select id="sort-by">
+          <option value="default">Sort: Default</option>
+          <option value="price-low">Price: Low to High</option>
+          <option value="price-high">Price: High to Low</option>
+          <option value="name">Name: A-Z</option>
+        </select>
+      </section>
+
+      <section id="product-grid" class="product-grid" aria-live="polite"></section>
+    </main>
+
+    <aside id="cart-drawer" class="cart-drawer" aria-hidden="true">
+      <div class="cart-header">
+        <h3>Your Cart</h3>
+        <button id="close-cart" class="icon-btn" aria-label="Close cart">✕</button>
+      </div>
+
+      <ul id="cart-items" class="cart-items"></ul>
+
+      <div class="cart-footer">
+        <p>Items: <span id="cart-qty">0</span></p>
+        <p>Total: ₹<span id="cart-total">0</span></p>
+        <div class="cart-actions">
+          <button id="clear-cart" class="secondary">Clear Cart</button>
+          <button class="checkout">Checkout</button>
+        </div>
+      </div>
+    </aside>
+
+    <script src="script.js"></script>
+  </body>
+</html>
